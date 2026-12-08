@@ -1,0 +1,10 @@
+langchain
+langchain-community
+langchain-openai
+langchain-ollama
+langchain-mcp-adapters
+langgraph
+streamlit
+mcp
+fastapi
+uvicorn
